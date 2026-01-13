@@ -1,0 +1,12 @@
+useEffect:
+
+life cycles
+
+mountingphase
+updatingphase
+unmountingphase
+
+syntax:
+useEffect(()=>{
+    //code
+},[])
